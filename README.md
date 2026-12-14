@@ -1,6 +1,6 @@
-# Sunday School Schedule 2026
+# Sunday School Schedule 2027
 
-Come Follow Me 2026 (Old Testament) schedule tools for the Church of Jesus Christ of Latter-day Saints.
+Come Follow Me 2027 (New Testament) schedule tools for the Church of Jesus Christ of Latter-day Saints.
 
 ## Tools
 

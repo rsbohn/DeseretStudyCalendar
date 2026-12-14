@@ -1,4 +1,4 @@
-"""CLI viewer for the Come Follow Me 2026 Sunday School schedule."""
+"""CLI viewer for the Come Follow Me 2027 Sunday School schedule."""
 
 import sys
 from datetime import date
